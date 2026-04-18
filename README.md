@@ -42,6 +42,22 @@ python -m uvicorn app.main:app --reload
 
 Open `http://127.0.0.1:8000`
 
+## Run with Docker
+
+Build and start the backend via Docker:
+
+```powershell
+docker compose up --build
+```
+
+Then open `http://127.0.0.1:8000`
+
+To stop the service:
+
+```powershell
+docker compose down
+```
+
 ## Main API Endpoints
 
 - `GET /api/health`
